@@ -1,0 +1,12 @@
+Topic: SQL joints
+Type: NOTES
+Date: 26-12-31
+---------------------------------------------
+
+Here are 5 simple bullet points on **SQL JOINs** for quick exam revision:
+
+*   **Definition:** A JOIN is used to combine rows from two or more tables based on a related column between them (like a Foreign Key meeting a Primary Key).
+*   **INNER JOIN:** Returns **only the matching rows** in both tables. If there’s no match, the data is ignored (it's the most common join).
+*   **LEFT (OUTER) JOIN:** Returns **all rows from the left table**, and the matched rows from the right table. If there’s no match on the right, it fills those columns with `NULL`.
+*   **RIGHT (OUTER) JOIN:** Returns **all rows from the right table**, and the matched rows from the left table. If there’s no match on the left, it fills those columns with `NULL`.
+*   **FULL (OUTER) JOIN:** Returns **all rows when there is a match** in either the left or the right table. Rows without a match on either side will show `NULL`.
